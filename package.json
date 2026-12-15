@@ -1,0 +1,5 @@
+{
+  "name": "metok",
+  "version": "0.1.0",
+  "description": "Encoding decl checks for XML documents (typescript, single file, no dependencies)"
+}
